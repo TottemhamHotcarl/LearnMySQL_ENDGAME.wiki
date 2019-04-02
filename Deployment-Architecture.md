@@ -1,1 +1,1 @@
-![Deployment Architecture](https://drive.google.com/open?id=1K0Y1ZCglmCQF1nDH4CAiqq9DdYyGfAsM)
+![](https://drive.google.com/open?id=1K0Y1ZCglmCQF1nDH4CAiqq9DdYyGfAsM)
