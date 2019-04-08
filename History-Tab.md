@@ -10,4 +10,4 @@ The History tab
 
 3.The result of the query is  stored in a result set.
 
-4.The query is then displayed o the output text area that has edit set to edit off.
+4.The query is then displayed on the output text area that has edit set to edit off.
