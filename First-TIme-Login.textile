@@ -1,6 +1,8 @@
 FIRST TIME LOGIN
 ***
 
-![firstTimeLogin](https://user-images.githubusercontent.com/42168214/55723375-36aca380-5a09-11e9-98bf-d15fe98d834f.jpg)If a successful first time login
+![firstTimeLogin](https://user-images.githubusercontent.com/42168214/55723375-36aca380-5a09-11e9-98bf-d15fe98d834f.jpg)
+
+If a successful first time login
 1.The user get added to the server database in the student table with all their ldap information and under student data d"student_number"(d1234526).
 2.Create a database called d"Student_number" in the lamp server called d"student_number"
