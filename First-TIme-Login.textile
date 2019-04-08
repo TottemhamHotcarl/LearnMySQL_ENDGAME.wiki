@@ -1,4 +1,6 @@
-#FIRST TIME LOGIN
+FIRST TIME LOGIN
+***
+
 
 If a successful first time login
 1.The user get added to the server database in the student table with all their ldap information and under student data d"student_number"(d1234526).
