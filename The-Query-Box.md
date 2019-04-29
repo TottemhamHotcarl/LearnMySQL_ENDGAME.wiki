@@ -8,4 +8,6 @@ If a user would like to save the query then they click on the save button which 
 
 1. The user must enter a query_name and click save.
 2. Clicking save sends the query to our SQL database where the query is stored on the HISTORY table.
+
+
    
