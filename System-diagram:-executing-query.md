@@ -1,1 +1,1 @@
-fghg
+when executing a query in a query box, the diagram above explain the processes to getting output for each different query being executed.All essential information about how to retrieve output and from where.
