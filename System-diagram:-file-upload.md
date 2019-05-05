@@ -1,0 +1,1 @@
+This diagram explains steps taken when uploading a file, what components are functioning together for the upload to be successful.Different scenarios you can encounter when uploading a file.
