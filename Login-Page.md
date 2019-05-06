@@ -11,6 +11,6 @@ We then check if is their first time logging in:
 
 3. We send them to the WelcomeUI page.
 
-
+![firstTimeLogin](https://user-images.githubusercontent.com/47745894/57238411-9f4b6800-7029-11e9-8b39-74a7278f2998.jpg)
 *If not first time we send them to WelcomeUI
 
