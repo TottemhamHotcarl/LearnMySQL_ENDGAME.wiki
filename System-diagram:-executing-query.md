@@ -1,1 +1,2 @@
 when executing a query in a query box, the diagram above explain the processes to getting output for each different query being executed.All essential information about how to retrieve output and from where.
+![Query Box](https://user-images.githubusercontent.com/47745648/57213327-bd43a900-6fe6-11e9-9e53-e60e526f76b4.png)
