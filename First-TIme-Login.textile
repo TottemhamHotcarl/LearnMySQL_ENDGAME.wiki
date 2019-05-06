@@ -1,7 +1,8 @@
+![firstTimeLogin](https://user-images.githubusercontent.com/47745894/57237879-68c11d80-7028-11e9-9fb0-f78d603b29c1.jpg)
 FIRST TIME LOGIN
 ***
 
-![firstTimeLogin](https://user-images.githubusercontent.com/47745894/57237879-68c11d80-7028-11e9-9fb0-f78d603b29c1.jpg)
+
 
 If a successful first time login
 1.The user get added to the server database in the student table with all their ldap information and under student data d"student_number"(d1234526).
