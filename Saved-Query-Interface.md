@@ -1,1 +1,0 @@
-it is an interface where all queries that user chose to save can be copied and exported to.
