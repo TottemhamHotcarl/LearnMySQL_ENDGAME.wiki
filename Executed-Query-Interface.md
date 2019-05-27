@@ -1,0 +1,1 @@
+An interface where all the typed queries can be exported to.All copied and exported at the same time.
